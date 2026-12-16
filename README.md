@@ -1,7 +1,7 @@
 # Rick and Morty Dashboard
 
 **Aluno:** Emanuel Lima Santos  
-**Matrícula:** PREENCHER COM SUA MATRÍCULA
+**Matrícula:** 01719420
 
 ## Objetivo
 
