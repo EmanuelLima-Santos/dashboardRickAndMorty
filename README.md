@@ -29,7 +29,7 @@ Dashboard frontend responsivo para consultar personagens e episódios da série 
 Os comandos abaixo partem de um computador sem cópia prévia do projeto ou dependências instaladas. No terminal, execute:
 
 ```bash
-git clone https://github.com/EmanuelLima-Santos/dashboardRickAndMorty.git
+git clone https://github.com/SEU-USUARIO/dashboardRickAndMorty.git
 cd dashboardRickAndMorty
 npm install
 npm run dev
